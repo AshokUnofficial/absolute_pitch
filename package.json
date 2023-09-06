@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "start": "next start -p ${PORT:=3000}",
-    "build": "next build && next export",
+    "dev": "node init && next dev",
+    "start": "node init && next start -p ${PORT:=3000}",
+    "build": "node init && next build && next export",
     "prettier": "prettier --write '**/*.{js,css,html}'",
     "clear-all": "rimraf ./.cache ./.next ./node_modules"
   },
@@ -25,6 +25,7 @@
     "@react-spring/parallax": "^9.7.3",
     "@reacticons/ionicons": "^7.1.0",
     "apexcharts": "^3.41.0",
+    "axios": "^1.5.0",
     "bootstrap": "^5.3.0",
     "caniuse-lite": "^1.0.30001512",
     "canvasjs-react-charts": "^1.0.5",
