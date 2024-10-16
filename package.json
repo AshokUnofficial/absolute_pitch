@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "start": "next start -p ${PORT:=3000}",
-    "build": "next build && next export",
+    "dev": "node init && next dev",
+    "start": "node init && next start -p ${PORT:=3000}",
+    "build": "node init && next build && next export",
     "prettier": "prettier --write '**/*.{js,css,html}'",
     "clear-all": "rimraf ./.cache ./.next ./node_modules"
   },
